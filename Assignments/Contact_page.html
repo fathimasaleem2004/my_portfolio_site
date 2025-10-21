@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+
+<body>
+    <main>
+        <h1>Contact Form</h1>
+        <img src="https://cdn-icons-png.flaticon.com/512/646/646094.png" alt="contact icon" width="150">
+
+        <section>
+            <article>
+                <!--  Form Section: Collects user input for name and email -->
+                <form>
+                    <div>
+                        <!-- Name input field with label -->
+                        <!-- The label is linked to the input using 'for' attribute -->
+                        <label for="name">Name</label>
+                        <input type="name" id="name" required />
+                    </div>
+                    <!-- Paragraph with line breaks -->
+                    <br />
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required minlength="3" maxlength="10" />
+                    </div>
+                    <br />
+                    <div>
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" required />
+                    </div>
+                    <br />
+                    <div>
+                        <label for="message">Message</label>
+                        <input type="text" id="message" required />
+                    </div>
+                    <br />
+                    <!-- button-submit -->
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+            </article>
+            </form>
+        </section>
+        <br />
+        <button><a href="./index.html"> Back to home</a></button>
+    </main>
+    <footer>
+        <p>&copy; 2025 Fathima Saleem. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
